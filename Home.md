@@ -1,24 +1,24 @@
-# bitvictory.one API Document
+# BITXUN.IO API Document
 
 - - - - - -
 
 ## API 文档简介
 
-BITVICTORY API，API分为[公共接口](#公共接口)和[私有接口](#私有接口)，你可以使用公共接口查询行情数据，并使用私有接口进行交易。
+BITXUN API，API分为[公共接口](#公共接口)和[私有接口](#私有接口)，你可以使用公共接口查询行情数据，并使用私有接口进行交易。
 
 
 ### 公共接口
 
 **接口列表总览：**
-- 1.1 [获取交易对](https://github.com/bitvictoryone/api/wiki/1.1-获取交易对)
-- 1.2 [获取行情](https://github.com/bitvictoryone/api/wiki/1.2-获取行情)
-- 1.3 [获取深度](https://github.com/bitvictoryone/api/wiki/1.3-获取深度)
-- 1.4 [获取历史成交数据](https://github.com/bitvictoryone/api/wiki/1.4-获取历史成交数据)
+- 1.1 [获取交易对](https://github.com/bitxunio/api/wiki/1.1-获取交易对)
+- 1.2 [获取行情](https://github.com/bitxunio/api/wiki/1.2-获取行情)
+- 1.3 [获取深度](https://github.com/bitxunio/api/wiki/1.3-获取深度)
+- 1.4 [获取历史成交数据](https://github.com/bitxunio/api/wiki/1.4-获取历史成交数据)
 
 ### 私有接口
 
 对于私有接口，为了防止请求在网络传输过程中被篡改，您需要使用您的secretkey做签名认证，以保证我们收到的请求为您本人发出。
-对于secretkey的获取需登录[网站](https://www.bitvictory.one/account/api)获得。
+对于secretkey的获取需登录[网站](https://www.bitxun.io/account/api)获得。
 
 **签名认证算法**
 
@@ -62,7 +62,7 @@ Authorization = signature
 最终效果是长这样：
 ```
 POST /api/open/v1/orders HTTP/1.1
-Host: tradeapi.bitvictory.one
+Host: tradeapi.bitxun.io
 Authorization: 4ptxZomBV0q4vjFbJT3l7LOeDJo=
 Content-Type: application/json
 
@@ -85,13 +85,13 @@ Content-Type: application/json
 - 5.客户端可以随机加上一些键值对，有助于防止泄露SecretKey的概率，但是参与的话，都需要验签，同时，不能超过20个键值对。
 
 **接口列表总览：**
-- 2.1 [获取资产信息](https://github.com/bitvictoryone/api/wiki/2.1-获取资产信息)
-- 2.2 [下单](https://github.com/bitvictoryone/api/wiki/2.2-下单)
-- 2.3 [获取委托单](https://github.com/bitvictoryone/api/wiki/2.3-获取市场单个委托单)
-- 2.4 [获取批量委托单](https://github.com/bitvictoryone/api/wiki/2.4-获取市场批量委托单)
-- 2.5 [取消委托单](https://github.com/bitvictoryone/api/wiki/2.5-取消委托单)
-- 2.6 [获取充值地址](https://github.com/bitvictoryone/api/wiki/2.6-获取充值地址)
-- 2.7 [获取充值记录](https://github.com/bitvictoryone/api/wiki/2.7-获取充值记录)
-- 2.8 [获取提现地址](https://github.com/bitvictoryone/api/wiki/2.8-获取提现地址)
-- 2.9 [获取提现记录](https://github.com/bitvictoryone/api/wiki/2.9-获取提现记录)
-- 2.10 [提现](https://github.com/bitvictoryone/api/wiki/2.10-提现)
+- 2.1 [获取资产信息](https://github.com/bitxunio/api/wiki/2.1-获取资产信息)
+- 2.2 [下单](https://github.com/bitxunio/api/wiki/2.2-下单)
+- 2.3 [获取委托单](https://github.com/bitxunio/api/wiki/2.3-获取市场单个委托单)
+- 2.4 [获取批量委托单](https://github.com/bitxunio/api/wiki/2.4-获取市场批量委托单)
+- 2.5 [取消委托单](https://github.com/bitxunio/api/wiki/2.5-取消委托单)
+- 2.6 [获取充值地址](https://github.com/bitxunio/api/wiki/2.6-获取充值地址)
+- 2.7 [获取充值记录](https://github.com/bitxunio/api/wiki/2.7-获取充值记录)
+- 2.8 [获取提现地址](https://github.com/bitxunio/api/wiki/2.8-获取提现地址)
+- 2.9 [获取提现记录](https://github.com/bitxunio/api/wiki/2.9-获取提现记录)
+- 2.10 [提现](https://github.com/bitxunio/api/wiki/2.10-提现)
